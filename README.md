@@ -12,7 +12,7 @@ Date:21/09/2026
  ## PROCEDURE
 Step 1:
  
- *Create the sketch and select the plane XY 
+  *Create the sketch and select the plane XY 
  * Draw two construction lines through the orgin
  * Draw a circle at the origin  and draw other circles at the origin for radius 16,32 and 40
  * seperate the circles with dimentions option by 60 cm between each circles.
@@ -20,7 +20,7 @@ Step 1:
    
 Step 2:
 
- *Now connect the outer circles with inner circles by a straight line.
+  *Now connect the outer circles with inner circles by a straight line.
  * Also connect the outer circles by a circle of radius 21.
  * now trim the unwanted parts with a trim option.
  * now click the mirror and mirror the diagram.
